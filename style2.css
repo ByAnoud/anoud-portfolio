@@ -1312,3 +1312,174 @@ button:focus-visible {
   outline: 2px solid var(--lavender);
   outline-offset: 4px;
 }
+
+/* FINAL ICON AND MOBILE IMPROVEMENTS */
+
+.menu-toggle {
+  width: 42px;
+  height: 42px;
+  padding: 10px;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--mist);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--mauve);
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  width: 18px;
+  height: 1.5px;
+  display: block;
+  background: var(--mauve);
+  transition: transform 0.25s ease;
+}
+
+.menu-toggle.is-open span:first-child {
+  transform: translateY(3.75px) rotate(45deg);
+}
+
+.menu-toggle.is-open span:last-child {
+  transform: translateY(-3.75px) rotate(-45deg);
+}
+
+.certificate-art {
+  height: 100px;
+  display: grid;
+  place-items: center;
+  margin-top: 15px;
+}
+
+.certificate-art svg {
+  width: 60px;
+  height: 60px;
+  display: block;
+  color: var(--mauve);
+  transition: transform 0.3s ease;
+}
+
+.certificate-item:hover .certificate-art svg {
+  transform: rotate(12deg) scale(1.06);
+}
+
+.category-icon svg {
+  width: 58px;
+  height: 58px;
+  display: block;
+  color: var(--mauve);
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--lavender);
+  outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  .main-nav {
+    display: none;
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+  .certificate-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .certificate-item {
+    min-height: 245px;
+  }
+
+  .certificate-art svg {
+    width: 55px;
+    height: 55px;
+  }
+}
+
+@media (max-width: 380px) {
+  .menu-toggle {
+    width: 38px;
+    height: 38px;
+  }
+
+  .certificate-item {
+    padding: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .certificate-art svg,
+  .menu-toggle span {
+    transition: none;
+  }
+}
+
+/* SVG ARROWS AND DECORATIVE ELEMENTS */
+
+.button svg,
+.text-link svg,
+.category-link svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.about-mark {
+  position: relative;
+}
+
+.about-mark svg {
+  position: absolute;
+  top: 24px;
+  right: 25px;
+  width: 34px;
+  height: 34px;
+  color: var(--lavender);
+}
+
+.category-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero-actions .button {
+  gap: 15px;
+}
+
+@media (max-width: 700px) {
+  .about-mark svg {
+    width: 28px;
+    height: 28px;
+  }
+}
+.hero-stamp {
+  width: 100px;
+  min-height: 100px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.5;
+  letter-spacing: 1px;
+  white-space: normal;
+}
