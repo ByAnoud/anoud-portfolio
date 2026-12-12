@@ -1,8 +1,7 @@
 
 document.addEventListener("DOMContentLoaded", () => {
-  // Update the copyright year
-  const yearElements = document.querySelectorAll(".year");
-  yearElements.forEach((element) => {
+  // Copyright year
+  document.querySelectorAll(".year").forEach((element) => {
     element.textContent = new Date().getFullYear();
   });
 
@@ -11,43 +10,40 @@ document.addEventListener("DOMContentLoaded", () => {
   const navigation = document.querySelector(".main-nav");
 
   if (menuButton && navigation) {
+    const closeMenu = () => {
+      navigation.classList.remove("open");
+      menuButton.classList.remove("is-open");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Open navigation");
+    };
+
+    menuButton.setAttribute("aria-expanded", "false");
+
     menuButton.addEventListener("click", () => {
-      navigation.classList.toggle("open");
-      const isOpen = navigation.classList.contains("open");
+      const isOpen = navigation.classList.toggle("open");
+
+      menuButton.classList.toggle("is-open", isOpen);
       menuButton.setAttribute("aria-expanded", String(isOpen));
-      menuButton.textContent = isOpen ? "✕" : "☰";
+      menuButton.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+      );
     });
 
     navigation.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        navigation.classList.remove("open");
-        menuButton.setAttribute("aria-expanded", "false");
-        menuButton.textContent = "☰";
-      });
+      link.addEventListener("click", closeMenu);
+    });
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 700) closeMenu();
     });
   }
-});
-// Responsive Mobile Navigation
-const menuToggle = document.querySelector(".menu-toggle");
-const mainNav = document.querySelector(".main-nav");
 
-if (menuToggle && mainNav) {
-  menuToggle.setAttribute("aria-expanded", "false");
-
-  menuToggle.addEventListener("click", () => {
-    mainNav.classList.toggle("open");
-
-    const isOpen = mainNav.classList.contains("open");
-
-    menuToggle.setAttribute("aria-expanded", isOpen);
-    menuToggle.textContent = isOpen ? "✕" : "☰";
-  });
-
-  mainNav.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", () => {
-      mainNav.classList.remove("open");
-      menuToggle.textContent = "☰";
-      menuToggle.setAttribute("aria-expanded", "false");
+  // Back to top
+  document.querySelectorAll('a[href="#top"]').forEach((link) => {
+    link.addEventListener("click", (event) => {
+      event.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
     });
   });
-}
+});
