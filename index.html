@@ -1,25 +1,21 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="The Seasons of Anoud — personal portfolio of a Computer Science student.">
-
   <title>The Seasons of Anoud</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="./style2.css">
 </head>
 
-<body>
+<body id="top">
 
-  <!-- HEADER -->
   <header class="site-header">
-
     <a class="logo" href="index2.html">
       <span>AG</span>
       <small>THE SEASONS OF ANOUD</small>
@@ -34,21 +30,19 @@
       <a href="#contact">Contact</a>
     </nav>
 
-    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
-
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
   </header>
-
 
   <main>
 
-    <!-- HERO SECTION -->
+    <!-- HERO -->
     <section class="hero section-wrap">
 
       <div class="hero-copy">
-
-        <p class="eyebrow">
-          COMPUTER SCIENCE · ARTIFICIAL INTELLIGENCE
-        </p>
+        <p class="eyebrow">COMPUTER SCIENCE · ARTIFICIAL INTELLIGENCE</p>
 
         <h1>
           Every season<br>
@@ -62,80 +56,65 @@
         </p>
 
         <div class="hero-actions">
-
           <a class="button button-dark" href="#projects">
-            Explore my work <span>↗</span>
+            Explore my work
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 16L16 4M6 4H16V14" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
           </a>
 
           <a class="text-link" href="#about">
-            A little about me ↓
+            A little about me
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M10 3V17M4 11L10 17L16 11" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
           </a>
-
         </div>
-
       </div>
 
-
       <div class="hero-art">
-
         <div class="hero-frame">
-
           <div class="hero-monogram">A<span>.</span></div>
-
           <p class="frame-note">
             CURIOUS MIND<br>
             CREATIVE SOUL
           </p>
-
           <span class="frame-number">01 / 04</span>
-
         </div>
 
-        <span class="floating-word">GROWTH</span>
-        <span class="hero-stamp">EST. IN<br>2000s</span>
-
+        <span class="hero-stamp">GROWING<br>EVERY SEASON</span>
       </div>
 
       <div class="hero-bottom-note">
         <span>01</span>
         A COLLECTION OF IDEAS, PROJECTS & MOMENTS
       </div>
-
     </section>
-
 
     <!-- INTRO BAND -->
     <section class="intro-band">
-
       <p>LEARNING WITH PURPOSE</p>
       <p>CREATING WITH CURIOSITY</p>
       <p>GROWING WITH EVERY SEASON</p>
-
     </section>
 
-
-    <!-- ABOUT SECTION -->
+    <!-- ABOUT -->
     <section class="content-section section-wrap" id="about">
-
       <div class="section-heading">
-
         <p class="eyebrow">01 — THE PERSON BEHIND THE WORK</p>
-
-        <h2>
-          A little <em>introduction.</em>
-        </h2>
-
+        <h2>A little <em>introduction.</em></h2>
       </div>
 
-
       <div class="about-grid">
-
         <div class="about-mark">
-          AG<span>✳</span>
+          AG
+          <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <circle cx="32" cy="32" r="22" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M32 3V61M3 32H61M11 11L53 53M53 11L11 53" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
         </div>
 
         <div class="about-text">
-
           <h3>Hi, I'm Anoud Gori.</h3>
 
           <p>
@@ -155,80 +134,43 @@
             <span>BASED IN SAUDI ARABIA</span>
             <span>COMPUTER SCIENCE STUDENT</span>
           </div>
-
         </div>
-
       </div>
-
     </section>
-
 
     <!-- ACADEMIC JOURNEY -->
     <section class="content-section journey-section" id="journey">
-
       <div class="section-wrap">
-
         <div class="section-heading">
-
           <p class="eyebrow">02 — WHERE I'M GROWING</p>
-
-          <h2>
-            My academic <em>journey.</em>
-          </h2>
-
+          <h2>My academic <em>journey.</em></h2>
         </div>
-
 
         <div class="journey-card">
-
           <div>
-
             <span class="date-label">UNIVERSITY</span>
-
             <h3>Shaqra University</h3>
-
             <p>College of Computer and Information Technology</p>
-
           </div>
-
 
           <div class="journey-detail">
-
             <span class="date-label">FIELD OF STUDY</span>
-
             <h3>Computer Science</h3>
-
             <p>Specialization: Artificial Intelligence</p>
-
           </div>
-
         </div>
-
       </div>
-
     </section>
 
-
-    <!-- INTERESTS SECTION -->
+    <!-- INTERESTS -->
     <section class="content-section section-wrap" id="interests">
-
       <div class="section-heading">
-
         <p class="eyebrow">03 — WHAT SPARKS MY CURIOSITY</p>
-
-        <h2>
-          Areas of <em>interest.</em>
-        </h2>
-
-        <p class="section-intro">
-          A snapshot of my career-interest assessment results.
-        </p>
-
+        <h2>Areas of <em>interest.</em></h2>
+        <p class="section-intro">A snapshot of my career-interest assessment results.</p>
       </div>
 
-
       <div class="interest-list">
-
         <div class="interest-row">
           <span>01</span>
           <p>Game Development</p>
@@ -284,145 +226,94 @@
           <strong>14%</strong>
           <div class="interest-track"><i style="width:14%"></i></div>
         </div>
-
       </div>
-
     </section>
 
-
-    <!-- PROJECTS SECTION -->
+    <!-- PROJECTS -->
     <section class="content-section projects-section" id="projects">
-
       <div class="section-wrap">
-
         <div class="section-heading">
-
           <p class="eyebrow">04 — THINGS I'VE WORKED ON</p>
-
-          <h2>
-            Selected <em>projects.</em>
-          </h2>
-
+          <h2>Selected <em>projects.</em></h2>
         </div>
-
 
         <div class="project-grid">
 
-          <!-- PROJECT 01 -->
           <article class="project-card project-dark">
-
             <span class="project-index">PROJECT 01</span>
-
             <h3>RASD</h3>
-
             <p>
               A machine learning prototype designed to analyze videos
               and identify potential violent activities through
               video classification.
             </p>
-
             <div class="tag-list">
               <span>Python</span>
               <span>Machine Learning</span>
               <span>Flask</span>
             </div>
-
           </article>
 
-
-          <!-- PROJECT 02 -->
           <article class="project-card project-mauve">
-
             <span class="project-index">PROJECT 02</span>
-
             <h3>MASAR</h3>
-
             <p>
               A web project focused on building an organized,
               accessible, and user-friendly digital experience.
             </p>
-
             <div class="tag-list">
               <span>HTML</span>
               <span>CSS</span>
               <span>JavaScript</span>
             </div>
-
           </article>
 
-
-          <!-- PROJECT 03 -->
           <article class="project-card project-lavender">
-
             <span class="project-index">PROJECT 03</span>
-
             <h3>University Lost & Found</h3>
-
             <p>
               A university web application that helps students
               report lost belongings, browse found items,
               and manage claims.
             </p>
-
             <div class="tag-list">
               <span>PHP</span>
               <span>MySQL</span>
               <span>Web Development</span>
             </div>
-
           </article>
 
-
-          <!-- PROJECT 04 -->
           <article class="project-card project-sand">
-
             <span class="project-index">PROJECT 04</span>
-
             <h3>SANAD</h3>
-
             <p>
               A collaborative platform for presenting organized
               Islamic content through a thoughtful interface
               and a smooth user experience.
             </p>
-
             <div class="tag-list">
               <span>UI/UX</span>
               <span>Supabase</span>
               <span>Teamwork</span>
             </div>
-
           </article>
 
         </div>
-
       </div>
-
     </section>
 
-
-    <!-- ACTIVITIES SECTION -->
+    <!-- ACTIVITIES -->
     <section class="content-section section-wrap" id="activities">
-
       <div class="section-heading">
-
         <p class="eyebrow">05 — BEYOND THE CLASSROOM</p>
-
-        <h2>
-          Activities & <em>involvement.</em>
-        </h2>
-
+        <h2>Activities & <em>involvement.</em></h2>
       </div>
 
-
       <div class="activity-list">
-
         <article>
           <span>01</span>
-
           <div>
             <h3>Cybersecurity Club</h3>
-
             <p>
               Deputy President, with involvement in Quality & Development,
               Visual Creativity, Events, and Content committees.
@@ -430,13 +321,10 @@
           </div>
         </article>
 
-
         <article>
           <span>02</span>
-
           <div>
             <h3>DAIH — Data & AI Innovation</h3>
-
             <p>
               Member of the organizing team, contributing to media
               and documentation tasks.
@@ -444,13 +332,10 @@
           </div>
         </article>
 
-
         <article>
           <span>03</span>
-
           <div>
             <h3>Community Partnership</h3>
-
             <p>
               Participated in introducing computers and programming
               to elementary school students.
@@ -458,53 +343,41 @@
           </div>
         </article>
 
-
         <article>
           <span>04</span>
-
           <div>
             <h3>Cybersecurity Month</h3>
-
             <p>
               Participated as a presenter in a cybersecurity
               awareness activity.
             </p>
           </div>
         </article>
-
       </div>
-
     </section>
 
-
-    <!-- CERTIFICATES PREVIEW -->
+    <!-- CERTIFICATES -->
     <section class="certificate-preview">
-
       <div class="section-wrap certificate-preview-inner">
-
         <div>
-
           <p class="eyebrow">06 — MILESTONES & LEARNING</p>
-
           <h2>
             Every achievement<br>
             has its own <em>story.</em>
           </h2>
-
         </div>
 
         <a class="button button-light" href="certificates2.html">
-          Explore certificates <span>↗</span>
+          Explore certificates
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4 16L16 4M6 4H16V14" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
         </a>
-
       </div>
-
     </section>
 
-
-    <!-- CONTACT SECTION -->
+    <!-- CONTACT -->
     <section class="contact-section section-wrap" id="contact">
-
       <p class="eyebrow">07 — LET'S CONNECT</p>
 
       <h2>
@@ -512,35 +385,31 @@
         with a <em>hello.</em>
       </h2>
 
-      <p>
-        Thank you for taking a moment to explore my portfolio.
-      </p>
+      <p>Thank you for taking a moment to explore my portfolio.</p>
 
       <div class="hero-actions">
-
         <a class="button button-dark" href="mailto:alanoud5875@gmail.com">
-          Email me <span>↗</span>
+          Email me
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4 16L16 4M6 4H16V14" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
         </a>
 
-        <a
-          class="button button-dark"
-          href="https://www.linkedin.com/in/alanoud-mohammed-917a47345/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          LinkedIn <span>↗</span>
+        <a class="button button-dark"
+           href="https://www.linkedin.com/in/alanoud-mohammed-917a47345/"
+           target="_blank"
+           rel="noopener noreferrer">
+          LinkedIn
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4 16L16 4M6 4H16V14" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
         </a>
-
       </div>
-
     </section>
 
   </main>
 
-
-  <!-- FOOTER -->
   <footer class="site-footer">
-
     <a class="logo footer-logo" href="index2.html">
       <span>AG</span>
       <small>THE SEASONS OF ANOUD</small>
@@ -548,16 +417,11 @@
 
     <p>Made with curiosity & a little creativity.</p>
 
-    <a href="#top">BACK TO TOP ↑</a>
+    <a href="#top">BACK TO TOP</a>
 
-    <small>
-      © <span class="year"></span> ANOUD GORI
-    </small>
-
+    <small>© <span class="year"></span> ANOUD GORI</small>
   </footer>
 
-
   <script src="./script2.js"></script>
-
 </body>
 </html>
