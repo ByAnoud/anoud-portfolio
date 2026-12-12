@@ -4,20 +4,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="description" content="Explore professional development and Quran certificates by Anoud Gori.">
   <title>Certificates | The Seasons of Anoud</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
-
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="./style2.css">
 </head>
 
-<body>
+<body id="top">
 
   <header class="site-header">
-
     <a class="logo" href="index2.html">
       <span>AG</span>
       <small>THE SEASONS OF ANOUD</small>
@@ -28,15 +27,15 @@
       <a class="active" href="certificates2.html">Certificates</a>
     </nav>
 
-    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
-
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
   </header>
-
 
   <main>
 
     <section class="subpage-hero section-wrap">
-
       <p class="eyebrow">A COLLECTION OF MILESTONES</p>
 
       <h1>
@@ -50,37 +49,33 @@
       </p>
 
       <span class="subpage-number">06 — CERTIFICATES</span>
-
     </section>
-
 
     <section class="content-section section-wrap">
 
       <div class="section-heading">
-
         <p class="eyebrow">TWO COLLECTIONS</p>
-
         <h2>Explore my <em>certificates.</em></h2>
 
         <p class="section-intro">
           13 certificates documenting different learning journeys.
         </p>
-
       </div>
-
 
       <div class="certificate-category-grid">
 
-
         <!-- Professional Collection -->
-        <a class="category-card category-professional"
-           href="professional2.html">
+        <a class="category-card category-professional" href="professional2.html">
 
-          <span class="category-number">
-            01 / PROFESSIONAL
-          </span>
+          <span class="category-number">01 / PROFESSIONAL</span>
 
-          <div class="category-icon">✳</div>
+          <div class="category-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="32" r="22" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="32" cy="32" r="10" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M32 4V60M4 32H60M12 12L52 52M52 12L12 52" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
 
           <h2>
             Professional<br>
@@ -93,25 +88,27 @@
           </p>
 
           <span class="category-link">
-            EXPLORE COLLECTION ↗
+            EXPLORE COLLECTION
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 16L16 4M6 4H16V14" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
           </span>
 
-          <span class="category-count">
-            08 CERTIFICATES
-          </span>
-
+          <span class="category-count">08 CERTIFICATES</span>
         </a>
 
-
         <!-- Quran Collection -->
-        <a class="category-card category-quran"
-           href="quran2.html">
+        <a class="category-card category-quran" href="quran2.html">
 
-          <span class="category-number">
-            02 / QURAN
-          </span>
+          <span class="category-number">02 / QURAN</span>
 
-          <div class="category-icon">۞</div>
+          <div class="category-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <path d="M32 5L39 15L51 13L49 25L59 32L49 39L51 51L39 49L32 59L25 49L13 51L15 39L5 32L15 25L13 13L25 15L32 5Z" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="32" cy="32" r="12" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="32" cy="32" r="4" fill="currentColor"/>
+            </svg>
+          </div>
 
           <h2>
             Quran & Islamic<br>
@@ -125,27 +122,23 @@
           </p>
 
           <span class="category-link">
-            EXPLORE COLLECTION ↗
+            EXPLORE COLLECTION
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 16L16 4M6 4H16V14" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
           </span>
 
-          <span class="category-count">
-            05 CERTIFICATES
-          </span>
-
+          <span class="category-count">05 CERTIFICATES</span>
         </a>
-
 
       </div>
 
-
       <a class="back-link" href="index2.html">
-        ← Back to homepage
+        Back to homepage
       </a>
 
     </section>
-
   </main>
-
 
   <footer class="site-footer">
 
@@ -156,14 +149,10 @@
 
     <p>Made with curiosity & a little creativity.</p>
 
-    <small>
-      © <span class="year"></span> ANOUD GORI
-    </small>
+    <small>© <span class="year"></span> ANOUD GORI</small>
 
   </footer>
 
-
   <script src="./script2.js"></script>
-
 </body>
 </html>
